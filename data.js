@@ -1,5 +1,20 @@
 const fosiles = [
   {
+    "id": "24fbbbbe-b8e1-49b5-93dc-81092bd42f0e",
+    "lat": -34.638,
+    "lng": -58.3749,
+    "titulo": "Montes de Oca 210",
+    "direccion": "Montes de Oca 210",
+    "organismo": "Gastrópodos (Gastropoda) y otros",
+    "autor": "EIV",
+    "fecha": "2026-12-04T20:08:51.000Z",
+    "fotos": [
+      "fotos/24fbbbbe-b8e1-49b5-93dc-81092bd42f0e_1796414664.jpg",
+      "fotos/24fbbbbe-b8e1-49b5-93dc-81092bd42f0e_1796414670.jpg",
+      "fotos/24fbbbbe-b8e1-49b5-93dc-81092bd42f0e_1796414676.jpg"
+    ]
+  },
+  {
     "id": "f4818980-ddc2-11f1-ad24-1188ce7a6c08",
     "lat": -34.557015,
     "lng": -58.684239,
